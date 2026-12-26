@@ -1,6 +1,6 @@
 # J&K 3D Highway GeoAI & Sentinel-1 SAR Surveillance Atlas
 
-**Live 3D Atlas:** [Open Interactive Map](https://owais-geo.github.io/jk-corridor-geoai-sar-audit/) &nbsp;|&nbsp; **Technical Report:** [Read 4-Page Monograph (PDF)](./JK_Highway_GeoAI_SAR_Surveillance_Report.pdf)
+**Live 3D Atlas:** [Open Interactive Map](https://owais-geo.github.io/jk-corridor-geoai-sar-audit/) &nbsp;|&nbsp; **Technical Report:** [Open Technical Report (PDF)](./JK_Highway_GeoAI_SAR_Surveillance_Report.pdf)
 
 An independent, cloud-native geospatial audit of **339.7 km** (680 segments at 500 m chainage) across three strategic Himalayan highways in Jammu & Kashmir—**NH-44 (Udhampur–Ramban–Banihal)**, **NH-244 (Batote–Doda–Kishtwar)**, and **Mughal Road (Bafliaz–Peer Ki Gali–Shopian)**. The study pairs 3D WebGL terrain visualization with multi-year Sentinel-2 disturbance tracking (2019–2026), Sentinel-1 SAR geometric observability auditing, and external validation against **103 documented NASA COOLR highway landslides**.
 
