@@ -1,0 +1,12 @@
+corridor,seg_id,km_start,km_end,lat,lon,elev_mean_m,slope_p90_deg,max_upstream_km2,cum_scar_2019_2026_pct,prob_calibrated,asc_sar_degraded_pct,desc_sar_degraded_pct
+Mughal Road (Bafliaz-PeerKiGali-Shopian),20,9.5,10.0,33.62219,74.42558,1982.4,50.7,7.75,13.99,0.4118,37.0,29.8
+Mughal Road (Bafliaz-PeerKiGali-Shopian),34,16.5,17.0,33.62845,74.43084,2054.1,57.9,0.02,11.77,0.4118,47.7,42.3
+Mughal Road (Bafliaz-PeerKiGali-Shopian),37,18.0,18.5,33.6264,74.44145,2209.4,49.2,0.03,19.76,0.3154,25.4,28.2
+Mughal Road (Bafliaz-PeerKiGali-Shopian),42,20.5,21.0,33.63349,74.45915,2748.3,51.5,0.46,6.03,0.4118,39.5,27.2
+Mughal Road (Bafliaz-PeerKiGali-Shopian),47,23.0,23.5,33.63067,74.46913,2732.8,48.7,0.08,9.09,0.3548,27.6,44.4
+Mughal Road (Bafliaz-PeerKiGali-Shopian),58,28.5,29.0,33.63341,74.4856,2985.2,52.5,0.19,2.96,0.2887,46.5,27.9
+NH-244 (Batote-Doda-Kishtwar),165,82.0,82.5,33.15358,75.79803,1096.2,51.4,0.08,0.91,0.3548,55.7,42.4
+NH-244 (Batote-Doda-Kishtwar),166,82.5,83.0,33.15793,75.79845,1105.0,47.3,0.16,0.18,0.3548,41.9,47.6
+NH-244 (Batote-Doda-Kishtwar),167,83.0,83.5,33.16192,75.8007,1105.0,45.4,0.05,2.38,0.4118,41.7,38.3
+NH-244 (Batote-Doda-Kishtwar),211,105.0,105.5,33.30626,75.7801,1634.2,47.0,0.96,2.34,0.3548,45.1,27.7
+NH-44 (Udhampur-Ramban-Banihal),205,102.0,102.5,33.21456,75.27083,786.6,45.5,8.39,7.2,0.3548,25.4,26.6

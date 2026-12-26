@@ -1,0 +1,13 @@
+corridor,operational_tier,segments,highway_km,exposed_pop_500m
+Mughal Road (Bafliaz-PeerKiGali-Shopian),Tier 1: High-Risk & SAR Dual-Blind (Ground Sensors Required),6,3.0,1124
+Mughal Road (Bafliaz-PeerKiGali-Shopian),Tier 2: High-Risk & Single-Orbit SAR Required,31,15.5,3358
+Mughal Road (Bafliaz-PeerKiGali-Shopian),Tier 3: High-Risk & Dual-Orbit SAR Observable,10,5.0,1487
+Mughal Road (Bafliaz-PeerKiGali-Shopian),Tier 4: Lower-Risk Baseline Monitoring,118,58.68,15516
+NH-244 (Batote-Doda-Kishtwar),Tier 1: High-Risk & SAR Dual-Blind (Ground Sensors Required),4,2.0,1122
+NH-244 (Batote-Doda-Kishtwar),Tier 2: High-Risk & Single-Orbit SAR Required,64,32.0,16057
+NH-244 (Batote-Doda-Kishtwar),Tier 3: High-Risk & Dual-Orbit SAR Observable,47,23.5,11039
+NH-244 (Batote-Doda-Kishtwar),Tier 4: Lower-Risk Baseline Monitoring,101,50.5,19791
+NH-44 (Udhampur-Ramban-Banihal),Tier 1: High-Risk & SAR Dual-Blind (Ground Sensors Required),1,0.5,532
+NH-44 (Udhampur-Ramban-Banihal),Tier 2: High-Risk & Single-Orbit SAR Required,22,10.96,12817
+NH-44 (Udhampur-Ramban-Banihal),Tier 3: High-Risk & Dual-Orbit SAR Observable,13,6.5,6802
+NH-44 (Udhampur-Ramban-Banihal),Tier 4: Lower-Risk Baseline Monitoring,263,131.5,54896

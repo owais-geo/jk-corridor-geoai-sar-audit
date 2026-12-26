@@ -1,0 +1,2 @@
+Verified Events (<=1 km),Matched 500m Segs,Zero-Shot Ext ROC-AUC (Raw Prob),Zero-Shot Ext ROC-AUC (Cal Prob),Zero-Shot Ext ROC-AUC (S2 Scar),Mann-Whitney p (Prob),Mann-Whitney p (Scar),Slides in High-Risk Tiers (%),Real Slides in SAR-Distorted Zones
+103,73,0.5362,0.5207,0.4622,0.1559,0.8547,19.4% (vs 29.1% length),76.7% (4 Dual-Blind)

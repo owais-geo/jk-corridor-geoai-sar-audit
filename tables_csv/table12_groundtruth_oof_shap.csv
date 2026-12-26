@@ -1,0 +1,14 @@
+feature,mean_abs_shap,direction_corr
+built_pct,0.5632,0.408
+road_sinuosity,0.4111,-0.433
+elev_mean_m,0.3312,-0.036
+bare_rock_pct,0.2652,0.845
+road_grade_pct,0.2545,0.707
+slope_p90_deg,0.2522,0.472
+steep_gt35_pct,0.2001,0.662
+forest_pct,0.1871,-0.49
+steep_gt25_pct,0.1709,-0.266
+hand_lt5m_pct,0.1629,0.463
+log_upstream_km2,0.1443,0.354
+cum_scar_2019_2026_pct,0.1037,-0.069
+local_relief_m,0.1001,-0.643

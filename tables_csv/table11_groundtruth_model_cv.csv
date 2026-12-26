@@ -1,0 +1,5 @@
+"Model (Trained on NASA COOLR, NH-44 + NH-244)",Random ROC-AUC,Spatial 5km ROC-AUC,Leakage Drop,Spatial PR-AUC,Raw Brier
+RandomForest (Shallow),0.7356,0.6886,0.0471,0.2292,0.1469
+XGBoost (Shallow),0.7477,0.6766,0.0711,0.2249,0.1514
+LightGBM (Shallow),0.7341,0.6612,0.0728,0.2557,0.1422
+LogisticRegression (L2),0.6884,0.6316,0.0568,0.1993,0.2204

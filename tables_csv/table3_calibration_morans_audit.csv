@@ -1,0 +1,2 @@
+Spatial ROC-AUC (Calibrated),Raw ECE -> Calibrated ECE,Raw Brier -> Calibrated Brier,Moran's I (Target -> Residual),Spatial Autocorrelation Cut (%)
+0.5933,0.1534 -> 0.0438,0.2026 -> 0.1696,0.2392 (p=0.002) -> 0.2287 (p=0.002),4.4%

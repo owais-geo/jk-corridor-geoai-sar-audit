@@ -1,0 +1,4 @@
+Corridor,Verified Segs,Zero-Shot AUC (Optical Model),Zero-Shot AUC (S2 Scar),Zero-Shot AUC (Bare Rock %),Zero-Shot AUC (Slope P90),Zero-Shot AUC (Local Relief)
+Mughal Road (Bafliaz-PeerKiGali-Shopian),4/165,0.6491,0.4457,0.5784,0.3517,0.5606
+NH-244 (Batote-Doda-Kishtwar),21/216,0.4915,0.481,0.5969,0.5079,0.4607
+NH-44 (Udhampur-Ramban-Banihal),48/299,0.6137,0.5679,0.698,0.7873,0.6857
